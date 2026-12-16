@@ -76,12 +76,6 @@ Evaluated on the held-out test set (545 images), Google Colab T4 GPU:
 - Dice and F1 are mathematically identical for binary segmentation computed from pixel counts; both are reported for completeness.
 - Pixel accuracy is high for every model because lane pixels are a small fraction of each image, so IoU, Dice and Recall are better indicators of quality.
 
-## Demo
-
-<!-- Add screenshots to the screenshots/ folder and update the file names below -->
-| Model comparison | Predictions | Web interface |
-|---|---|---|
-| ![metrics](screenshots/fig_quality_metrics.png) | ![predictions](screenshots/fig_predictions.png) | ![ui](screenshots/gradio_ui.png) |
 
 ## Project structure
 
